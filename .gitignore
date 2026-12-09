@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# Local data (SQLite database, uploaded files)
+/data/
+/tmp-data/
+*.db
+*.db-wal
+*.db-shm
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
